@@ -1,0 +1,75 @@
+$date
+	Sun Aug 17 15:00:40 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module fullAdderV1_tb $end
+$var wire 1 ! t_s1 $end
+$var wire 1 " t_c1_out $end
+$var parameter 32 # DURATION $end
+$var reg 1 $ t_a1 $end
+$var reg 1 % t_b1 $end
+$var reg 1 & t_c1_in $end
+$scope module my_adder $end
+$var wire 1 $ a1 $end
+$var wire 1 % b1 $end
+$var wire 1 & c1_in $end
+$var wire 1 " c1_out $end
+$var wire 1 ' g $end
+$var wire 1 ( p $end
+$var wire 1 ! s1 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b101000 #
+$end
+#0
+$dumpvars
+0(
+0'
+0&
+0%
+0$
+0"
+0!
+$end
+#5
+1!
+1(
+1$
+#10
+1%
+0$
+#15
+0!
+1"
+0(
+1'
+1$
+#20
+0"
+1!
+0'
+1&
+0%
+0$
+#25
+1"
+0!
+1(
+1$
+#30
+1%
+0$
+#35
+1!
+0(
+1'
+1$
+#40

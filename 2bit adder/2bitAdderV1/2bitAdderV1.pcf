@@ -1,0 +1,9 @@
+# Pin constraint file for 2-bit adder
+# These are example mappings, not tied to a real board
+set_io A0 1
+set_io A1 2
+set_io B0 3
+set_io B1 4
+set_io S0 21
+set_io S1 22
+set_io S2 23

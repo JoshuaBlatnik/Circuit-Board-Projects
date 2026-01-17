@@ -1,0 +1,41 @@
+$date
+	Sun Aug 10 16:56:25 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module notGate_tb $end
+$var wire 1 ! t_y $end
+$var parameter 32 " DURATION $end
+$var reg 1 # t_a $end
+$scope module my_gate $end
+$var wire 1 # a $end
+$var wire 1 ! y $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b11110 "
+$end
+#0
+$dumpvars
+0#
+1!
+$end
+#5
+0!
+1#
+#10
+1!
+0#
+#15
+0!
+1#
+#20
+1!
+0#
+#30

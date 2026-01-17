@@ -1,0 +1,5 @@
+# placeholder pin constraints for sim only               # comments only
+# set_io a1   J1
+# set_io b1   J2
+# set_io s1   J3
+# set_io c1_out J4
